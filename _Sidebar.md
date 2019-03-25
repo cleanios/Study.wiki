@@ -1,4 +1,4 @@
-## 공지
+## [공지](https://github.com/cleanios/Study/wiki/%EA%B3%B5%EC%A7%80)
 
 ## 과제
 - [1주차](https://github.com/cleanios/Study/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)
